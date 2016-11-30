@@ -96,7 +96,7 @@ not ok 1 Basic addition can be performed
 
 ## Assertions
 
-The system comes with a basic range of assertions for common operations--
+The system comes with a basic range of assertions for common operations. All assertions are made with the pattern of `expect <x> to be <y> when <z>`.
 
 * `toEqual($x)`
 * `notToEqual($x)`
