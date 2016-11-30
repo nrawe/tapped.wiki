@@ -49,6 +49,51 @@ ok 1 Basic addition can be performed
 # fail  0
 ```
 
+
+## Handling Failures
+
+The framework outputs failure messages to try and make things easy for you to find the issue. Going back to our earlier example--
+
+```php
+<?php
+
+use Calculator;
+use function Rawebone\Tapped\test;
+
+
+test(Calculator::class, function ($expect) {
+
+    $calc = new Calculator();
+
+    $expect($calc->add(1, 1))
+        ->toEqual(3)
+        ->when('Basic addition can be performed')
+    ;
+
+});
+
+```
+
+This will give the following output--
+
+```tap
+TAP version 13
+# Calculator
+not ok 1 Basic addition can be performed
+    ---
+    operation: 'toEqual'
+    subject: 1
+    expectation: 2
+    file: '/path/to/file/tests/CalculatorTest.php',
+    line: 11
+    ...
+1..1
+# tests 1
+# pass  0
+# fail  1
+```
+
+
 ## Assertions
 
 The system comes with a basic range of assertions for common operations--
@@ -81,5 +126,12 @@ todo('This will not be executed', function ($expect) {
 
 });
 ```
+
+
+## Fixtures
+
+For simplicity, the framework has a very firm idea about test fixtures. They should be small, simple, and present at the start of the test run. To support this, the framework will always load the file `tests/fixtures.php`. The framework puts no constraints on how the user structures this file.
+
+
 
 
