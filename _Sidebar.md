@@ -1,4 +1,5 @@
-* [Getting started](../wiki/getting-started)
+* [Installation](../wiki/installation)
+* [Writing tests](../wiki/writing-tests)
 * [Fixtures](../wiki/fixtures)
 * [Extension writing](../wiki/extension-writing)
 * [Creating comparisons](../wiki/extension-writing#comparisons)
