@@ -33,7 +33,6 @@ test(Calculator::class, function ($expect) {
         ->when('Basic addition can be performed')
     ;
 
-
 });
 
 ```
@@ -49,3 +48,38 @@ ok 1 Basic addition can be performed
 # pass  1
 # fail  0
 ```
+
+## Assertions
+
+The system comes with a basic range of assertions for common operations--
+
+* `toEqual($x)`
+* `notToEqual($x)`
+* `toBeTrue()`
+* `toBeFalse()`
+* `toBeNumeric()`
+* `toBeIntegral()`
+* `toBeString()`
+* `toBeAnInstanceOf($x)`
+* `toHaveCount($x)` _(arrays only)_
+* `toContainKey($x)` _(arrays only)_
+* `toContainValue($x)` _(arrays only)_
+
+This default set can be easily expanded on for your needs by [writing a custom comparison](https://github.com/nrawe/tapped/wiki/extension-writing#comparisons).
+
+
+## Todos
+
+There are times when you want to prototype out some code, I get that. As such you can swap `test` for `todo`--
+
+```php
+<?php
+
+use function Rawebone\Tapped\{test, todo};
+
+todo('This will not be executed', function ($expect) {
+
+});
+```
+
+
