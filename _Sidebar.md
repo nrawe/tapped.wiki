@@ -6,4 +6,4 @@
   * [Todos](../wiki/Writing-Tests#todos)
   * [Fixtures](../wiki/Writing-Tests#fixtures)
 * [Extension writing](../wiki/extension-writing)
-  * [Creating comparisons](../wiki/extension-writing#comparisons)
+  * [Creating comparisons](../wiki/extension-writing#creating-comparisons)
